@@ -1,0 +1,4 @@
+[project]
+name = "nivac"
+version = "0.1.0"
+description = "nivac - datetime offset for TOML files, in Python"
